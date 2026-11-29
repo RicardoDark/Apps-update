@@ -1,14 +1,6 @@
 {
   "versao": 4,
 
-  "servidores": [
-    {"tipo": "piped", "url": "https://api.piped.private.coffee"},
-    {"tipo": "piped", "url": "https://pipedapi.ducks.party"},
-    {"tipo": "inv", "url": "https://yt.chocolatemoo53.com"}
-  ],
-  "chave_api": "",
-  "sponsorblock": "https://sponsor.ajay.app",
-
   "_____1_TV_____": "TV AO VIVO. Uma unica pasta: Canais 24 Horas. O app busca no YouTube os canais ao vivo (lista 'buscas'), nao precisa por canal na mao. Para acrescentar um canal fixo: coloque { \"nome\": \"...\", \"id\": \"11 letras do video ao vivo\" } em 'canais'.",
   "tv": [
     {
@@ -52,7 +44,6 @@
     {"key": "infantil", "tipo": "movies", "title": "Filmes | Infantil e Família", "q": "filme infantil família completo dublado", "min": 2400},
     {"key": "classicos", "tipo": "movies", "title": "Filmes | Clássicos", "q": "filme clássico antigo completo dublado", "min": 3000},
     {"key": "nacionais", "tipo": "movies", "title": "Filmes | Nacionais", "q": "filme nacional brasileiro completo", "min": 3000},
-    {"key": "evangelicos", "tipo": "movies", "title": "Filmes | Evangélicos", "q": "filmes evangelicos completo dublado", "min": 2400},
     {"_": "=================== 3 - SERIES (24 horas em primeiro, depois series, clipes e videos) ==================="},
     {"key": "24horas", "tipo": "series", "title": "Séries | 24 Horas", "q": "24 horas ao vivo maratona dublado ptbr", "ao_vivo": true},
     {"key": "animes", "tipo": "series", "title": "Séries | Animes", "q": "anime completo dublado português", "min": 1200},
@@ -78,8 +69,6 @@
     {"key": "clipes80", "tipo": "series", "title": "Clipes | Anos 80", "q": "80s official music video hits"},
     {"key": "clipes90", "tipo": "series", "title": "Clipes | Anos 90", "q": "90s official music video hits"},
     {"key": "clipes2000", "tipo": "series", "title": "Clipes | Anos 2000", "q": "2000s official music video hits"},
-    {"key": "portadosfundos", "tipo": "series", "title": "Videos | porta dos fundos", "q": "porta dos fundos oficial video"},
-    {"key": "galofrito", "tipo": "series", "title": "Videos | galo frito", "q": "galo frito oficial video"},
     {"key": "nocturnal", "tipo": "series", "title": "Clipes | Nocturnal Records", "q": "Nocturnal Records"},
     {"key": "Repo!", "tipo": "series", "title": "Clipes | Repo! The Genetic Opera", "q": "Repo! The Genetic Opera Official Video"},
     {"key": "K-pop", "tipo": "series", "title": "Clipes | K-pop Asian", "q": "kpop girl group official MV"},
@@ -92,14 +81,14 @@
     {"key": "BlackEyedPeas", "tipo": "series", "title": "Clipes | Black Eyed Peas", "q": "Black Eyed Peas (Official Video)"},
     {"key": "OfficialVideo", "tipo": "series", "title": "Clipes | Official Video", "q": "Clipes Official Video"},
     {"key": "brasil", "tipo": "series", "title": "Clipes | Brasil", "q": "official videoclip brasil"},
-    {"key": "parodia", "tipo": "series", "title": "Clipes | Parodia", "q": "parodia video clips"},
-    {"key": "cdzremake", "tipo": "series", "title": "Videos | cdz ia", "q": "CDZ Remake ia ptbr"},
+    {"key": "parodia", "tipo": "series", "title": "Videos | Parodia", "q": "parodia video clips"},
+    {"key": "cdzremake", "tipo": "series", "title": "Videos | cdz ia", "q": "cdz remake ia ptbr"},
     {"key": "jogos", "tipo": "series", "title": "Videos | GamePlay", "q": "jogos gameplay play pt br"},
-    {"key": "dbd", "tipo": "series", "title": "Videos | DBD", "q": "Dead By Daylight no commentary"},
+    {"key": "dbd", "tipo": "series", "title": "Videos | DBD", "q": "dead by daylight no commentary"},
     {"key": "kof", "tipo": "series", "title": "Videos | KOF", "q": "M. Bizarro"},
     {"key": "terceiroolho", "tipo": "series", "title": "Videos | Terceiro olho", "q": "Terceiro olho"},
     {"key": "mantras", "tipo": "series", "title": "Videos | Mantras", "q": "mantras Terceiro olho"},
-    {"key": "noticiasrecentes", "tipo": "series", "title": "Videos | Noticias recentes", "q": "noticias recentes"},
-    {"key": "espiritismo", "tipo": "series", "title": "Videos | Espiritismo", "q": "espiritismo dublado"}
+    {"key": "ued", "tipo": "series", "title": "Videos | Universo Em Desencanto", "q": "Audio Leitura Universo Em Desencanto"},
+    {"key": "mjc", "tipo": "series", "title": "Videos | M.J.C", "q": "Manuel Jacinto Coelho"}
   ]
 }
